@@ -1,0 +1,16 @@
+# Local terraform directories
+.terraform/
+
+# State files (Bohot sensitive hain!)
+*.tfstate
+*.tfstate.backup
+
+# Variable values (Isme aapka Project ID aur secrets honge)
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+
+# Sensitive variable files
+terraform.tfvars
